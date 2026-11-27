@@ -151,15 +151,19 @@
         const buscaUrl = window.location.search;
         let codigoGet = null;
 
-        if (buscaUrl.startsWith("?codigo")) {
+        if (buscaUrl.startsWith("?codigo") && !buscaUrl.includes("=")) {
             const expressaoBruta = buscaUrl.replace("?codigo", "");
 
-            const contaLimpa = expressaoBruta.replace(/[^0-9+\-*/().]/g, "");
+            const ehContaValida = /^\d+[+\-*/]\d+/.test(expressaoBruta);
 
-            try {
-                codigoGet = new Function("return " + contaLimpa)();
-            } catch (erro) {
-                console.error("Expressão inválida na URL");
+            if (ehContaValida) {
+                const contaLimpa = expressaoBruta.replace(/[^0-9+\-*/().]/g, "");
+
+                try {
+                    codigoGet = new Function("return " + contaLimpa)();
+                } catch (erro) {
+                    console.error("Expressão inválida na URL");
+                }
             }
             window.history.replaceState({}, document.title, window.location.pathname);
         }
