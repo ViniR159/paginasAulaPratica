@@ -148,11 +148,19 @@
             });
         };
 
-       
-        const parametro = new URLSearchParams(window.location.search);
-        const codigoGet = parametro.get("codigo");
+        const buscaUrl = window.location.search;
+        let codigoGet = null;
 
-        if (codigoGet) {
+        if (buscaUrl.startsWith("?codigo")) {
+            const expressaoBruta = buscaUrl.replace("?codigo", "");
+
+            const contaLimpa = expressaoBruta.replace(/[^0-9+\-*/().]/g, "");
+
+            try {
+                codigoGet = new Function("return " + contaLimpa)();
+            } catch (erro) {
+                console.error("Expressão inválida na URL");
+            }
             window.history.replaceState({}, document.title, window.location.pathname);
         }
 
