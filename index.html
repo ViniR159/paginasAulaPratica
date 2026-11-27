@@ -143,7 +143,7 @@
                         clearInterval(tempo);
                     }
 
-                    tempoletras += 1 / 10;
+                    tempoletras += 1 / 1;
                 }, 20);
             });
         };
@@ -192,13 +192,19 @@
                         // Cria um container logo após o h2 para colocar as imagens
                         const containerImagens = document.createElement("span");
                         
-                        enigmaSelecionado.enigma.forEach(caminhoImg => {
+                       enigmaSelecionado.enigma.forEach(caminhoImg => {
                             const img = document.createElement("img");
                             img.src = caminhoImg;
                             img.style.margin = "10px";
                             img.style.border = "2px solid #00ff41";
+                            img.style.maxWidth = "85vw";
+                            img.style.maxHeight = "45vh";
+                            img.style.width = "auto";
+                            img.style.height = "auto";
+                            img.style.objectFit = "contain";
                             containerImagens.appendChild(img);
                         });
+
 
                         caixaenigma.insertAdjacentElement("afterend", containerImagens);
                     } else {
