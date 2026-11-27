@@ -1,0 +1,40 @@
+{
+    "enigmas": {
+        "enigma1": {
+            "enigma": "O que é, o que é: o único lugar desta escola onde você precisa pagar pelo lanche, mas a dose diária de cafeína para sobreviver às aulas é por conta da casa. Chegando lá, abaixe o olhar: a próxima pista está escondida no 'teto' de quem olha para o chão debaixo das mesas.",
+            "codigo": ""
+        },
+        "enigma2": {
+            "enigma": "O que é, o que é: fica dentro do computador e é o lugar para onde vai tudo o que você baixa da internet. Abra o PC e boa sorte",
+            "codigo": "A .16"
+        },
+        "enigma3": {
+            "enigma": [
+                "3/img (2).jpeg",
+                "3/img (3).jpeg",
+                "3/img (4).jpeg"
+            ],
+            "codigo": "B .8"
+        },
+        "enigma4": {
+            "enigma": "O que é, o que é: é a única pessoa da sala que já sabe o final deste caça ao tesouro e está só observando vocês correrem. Vá até quem comanda a aula e descubra o que ele está guardando.",
+            "codigo": "C 50"
+        },
+        "enigma5": {
+            "enigma": "O que é, o que é: precisa de água para viver, de sol para crescer e deixa qualquer ambiente mais bonito. Onde será que estou?",
+            "codigo": "D .0"
+        },
+        "enigma6": {
+            "enigma": "O que é, o que é: não é professor nem instrutor, mas sabe de tudo o que acontece na escola. Não precisa estar em sala para saber se alguém está aprontando e, quando aparece no corredor, até quem não deve nada fica comportado! Procure quem está sempre de olho em tudo.",
+            "codigo": "E 172"
+        },
+        "enigma7": {
+            "enigma": "O que é, o que é: em vez de imprimir uma folha, constrói objetos! Tem três dimensões e trabalha camada por camada. Quem sou eu?",
+            "codigo": "F 8:"
+        },
+        "enigma8": {
+            "enigma": "O que é, o que é: para terminar esta jornada, você não precisa ir para um lugar novo, mas voltar ao ponto de partida. O tesouro está escondido exatamente onde esta história começou — naquelas imagens em movimento que deram o pontapé inicial de tudo. Volte ao começo",
+            "codigo": "G 00"
+        }
+    }
+}
